@@ -74,10 +74,10 @@
     "@stryker-mutator/vitest-runner": "^10.0.0",
     "@types/node": "^26",
     "@vitest/coverage-v8": "^4",
-    "fast-check": "^4",
+    "fast-check": "^5",
     "publint": "^0.3",
     "reflect-metadata": "^0.2",
-    "tsup": "^8",
+    "tsup": "^9",
     "typedoc": "^0.28",
     "typescript": "^5",
     "vitest": "^4"
